@@ -1,2 +1,4 @@
 
-console.log("StudentHub is running!");
+
+console.log("StudentHub Dashboard Loaded Successfully!");
+

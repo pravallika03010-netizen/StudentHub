@@ -4,14 +4,118 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>StudentHub</title>
+    <title>StudentHub | Student Dashboard</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <h1>Welcome to StudentHub!</h1>
-    <p>Your personal student productivity platform.</p>
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2 class="logo">StudentHub</h2>
+
+            <nav>
+                <a href="#" class="active">Dashboard</a>
+                <a href="#">My Tasks</a>
+                <a href="#">Study Planner</a>
+                <a href="#">Deadlines</a>
+                <a href="#">Opportunities</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="#">Settings</a>
+                <p>StudentHub © 2026</p>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Welcome back! Here's your academic overview.</p>
+                </div>
+                <div class="profile">Student</div>
+            </header>
+
+            <!-- Overview Cards -->
+            <section class="stats-grid">
+
+                <div class="stat-card">
+                    <p>Total Tasks</p>
+                    <h2>12</h2>
+                    <span>Tasks planned</span>
+                </div>
+
+                <div class="stat-card">
+                    <p>Completed</p>
+                    <h2>8</h2>
+                    <span>Tasks finished</span>
+                </div>
+
+                <div class="stat-card">
+                    <p>Pending</p>
+                    <h2>4</h2>
+                    <span>Tasks remaining</span>
+                </div>
+
+                <div class="stat-card">
+                    <p>Study Hours</p>
+                    <h2>18 hrs</h2>
+                    <span>This week</span>
+                </div>
+
+            </section>
+
+            <!-- Dashboard Sections -->
+            <section class="dashboard-grid">
+
+                <div class="content-card">
+                    <h2>Today's Tasks</h2>
+
+                    <div class="task">
+                        <span>Complete Mathematics assignment</span>
+                        <span class="priority">High</span>
+                    </div>
+
+                    <div class="task">
+                        <span>Revise Physics chapter</span>
+                        <span class="medium">Medium</span>
+                    </div>
+
+                    <div class="task">
+                        <span>Practice English vocabulary</span>
+                        <span class="low">Low</span>
+                    </div>
+                </div>
+
+                <div class="content-card">
+                    <h2>Upcoming Deadlines</h2>
+
+                    <div class="deadline">
+                        <strong>Mathematics Assignment</strong>
+                        <p>Due: 10 December 2026</p>
+                    </div>
+
+                    <div class="deadline">
+                        <strong>Physics Project</strong>
+                        <p>Due: 15 December 2026</p>
+                    </div>
+
+                    <div class="deadline">
+                        <strong>English Presentation</strong>
+                        <p>Due: 20 December 2026</p>
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+    </div>
 
     <script src="script.js"></script>
 </body>
 </html>
+
